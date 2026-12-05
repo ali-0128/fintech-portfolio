@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali Rabie | Fintech, Payments &amp; E-commerce Data Analyst</title>
+<meta name="description" content="Portfolio of Ali Rabie Mahmoud, data analyst specialising in fintech, payments and e-commerce analytics: TPV and profitability, declines, churn, growth and forecasting with SQL Server, Power BI, Excel and Python.">
+<meta property="og:title" content="Ali Rabie | Fintech, Payments &amp; E-commerce Data Analyst">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><nav>
+<b><a href="#home" style="color:inherit">Ali Rabie</a></b>
+<button id="mb" aria-label="Menu">&#9776;</button>
+<ul id="nv"><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
+
+<main>
+<div class="w" id="home"><div class="hero">
+<div>
+<span class="eyebrow">Fintech &middot; Payments &middot; E-commerce</span>
+<h1>Data Analyst who turns <span>payments data</span> into decisions</h1>
+<p>1+ year of experience in business intelligence. Six connected projects on one merchant-acquiring dataset (1M+ transactions, 1,200 merchants) plus e-commerce analytics: TPV and profitability, declines, churn, growth and forecasting, built with SQL Server, Power BI, Excel and Python.</p>
+<a class="btn b1" href="#projects">View Projects</a><a class="btn b2" href="Ali_Rabie_Fintech_Payments_Analyst_CV.pdf">Download CV</a>
+<div class="chips"><a href="mailto:alirabie0128@gmail.com">alirabie0128@gmail.com</a><a href="https://www.linkedin.com/in/alirabie0128/">LinkedIn</a><a href="https://github.com/ali-0128">GitHub</a><span style="color:var(--mu);padding:4px 6px">Cairo, Egypt</span></div>
+</div>
+<img class="ph" src="https://ali-0128.github.io/Portfolio/assets/Profile.jpeg" alt="Ali Rabie Mahmoud">
+</div>
+<div class="stats">
+<div class="st"><b>1M+</b><span>transactions analysed</span></div>
+<div class="st"><b>6 + 5</b><span>projects, one payments business</span></div>
+<div class="st"><b>121</b><span>DAX measures built</span></div>
+<div class="st"><b>EGP 2.17M</b><span>TPV overstatement caught in the audit</span></div>
+</div></div>
+
+<section id="about"><div class="w">
+<span class="eyebrow">About</span><h2>One business, studied from every angle</h2>
+<p class="sub">Instead of six unrelated datasets, I chose electronic payments and built six projects around the questions a payments team asks every quarter: can we trust the numbers, where do we earn, why do payments fail, who are we losing, where will growth come from, and what should we plan for. All six share the same data and metric definitions, so the figures tie out from one project to the next. My background in statistics shapes how I define metrics, compare rates instead of counts, and state what the data cannot show.</p>
+</div></section>
+
+<section id="projects" style="padding-top:20px"><div class="w">
+<span class="eyebrow">Projects</span><h2>Featured projects</h2>
+<p class="note">The payments dataset is <b>synthetic</b>, modelled on a merchant-acquiring business in Egypt. The methods, definitions and checks are the real work, and each project states its data limits.</p>
+<div class="tabs" id="tb"><button class="on" data-f="all">All (11)</button><button data-f="pay">Fintech &amp; Payments (6)</button><button data-f="oth">E-commerce &amp; more (5)</button></div>
+<div class="grid">
+
+<article class="card" data-g="pay"><img src="assets/p1_erd.png" alt="Database diagram" loading="lazy" onerror="this.style.display='none'"><div class="cb">
+<span class="tag">1 &middot; Data quality &middot; Python, Power Query, SQL Server</span><h3>Payments Data Audit &amp; EDA</h3>
+<p class="q">Can we trust the numbers?</p>
+<p>Profiled 8 tables, ran 25+ business-rule tests, cleaned with documented evidence and built the relational model with SQL views.</p>
+<p class="res">2,000 duplicate transactions overstated TPV by EGP 2.17M; merchant revenue reconciled for 1,180 of 1,200 merchants (581 before).</p>
+<div class="m"><i>Reconciliation</i><i>Data modelling</i><i>SQL</i></div>
+<a class="lk" href="https://github.com/ali-0128/payments-analytics-portfolio/tree/main/Project1_Payments_Audit_EDA">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="pay"><img src="assets/p2_overview.png" alt="Performance dashboard" loading="lazy" onerror="this.style.display='none'"><div class="cb">
+<span class="tag">2 &middot; Performance &middot; Power BI, DAX</span><h3>Performance &amp; Profitability Dashboard</h3>
+<p class="q">Where do we make money?</p>
+<p>A 7-page report with 56 DAX measures on TPV, revenue, margin, approval and decline rates, terminals, sales, onboarding and budget.</p>
+<p class="res">Enterprise merchants carry 47% of volume but 26% of gross profit (take rate 1.23% vs 2.45% for Micro).</p>
+<div class="m"><i>KPI design</i><i>DAX</i><i>Storytelling</i></div>
+<a class="lk" href="https://github.com/ali-0128/payments-analytics-portfolio/tree/main/Project2_Performance_Profitability">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="pay"><img src="assets/p3_declines.png" alt="Decline analytics dashboard" loading="lazy" onerror="this.style.display='none'"><div class="cb">
+<span class="tag">3 &middot; Operations &amp; risk &middot; Excel, SQL Server</span><h3>Transaction Decline Analysis</h3>
+<p class="q">Why do payments fail, and what can we fix?</p>
+<p>Formula-driven model on 75K declines (EGP 115M): reasons, channels, hours, merchant risk and recovery scenarios.</p>
+<p class="res">Decline rate fell from 8.9% to 6.9%; E-commerce declines at 3&times; the POS rate; night-time declines are fraud-rule driven; 38% are addressable.</p>
+<div class="m"><i>Counts vs rates</i><i>Scenarios</i><i>Excel</i></div>
+<a class="lk" href="https://github.com/ali-0128/payments-analytics-portfolio/tree/main/Project3_Decline_Analysis">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="pay"><img src="assets/p4_churn.png" alt="Churn dashboard" loading="lazy" onerror="this.style.display='none'"><div class="cb">
+<span class="tag">4 &middot; Retention &middot; Power BI, DAX</span><h3>Merchant Churn &amp; Retention</h3>
+<p class="q">Which merchants are we losing, and why?</p>
+<p>Defined churn from 60 days of inactivity (no churn date in the data), compared drivers and built a prioritised win-back list.</p>
+<p class="res">About 1 in 5 activated merchants churns and under 1% return; onboarding over 14 days nearly doubles churn (29&ndash;33% vs 16&ndash;17%).</p>
+<div class="m"><i>Churn definition</i><i>Early warning</i><i>CRM list</i></div>
+<a class="lk" href="https://github.com/ali-0128/payments-analytics-portfolio/tree/main/Project4_Merchant_Churn">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="pay"><img src="assets/p5_growth.png" alt="Growth dashboard" loading="lazy" onerror="this.style.display='none'"><div class="cb">
+<span class="tag">5 &middot; Growth &middot; Power BI, DAX</span><h3>Merchant Growth &amp; Revenue Expansion</h3>
+<p class="q">Where will growth come from?</p>
+<p>A 5-page report with 49 measures: acquisition, activation, merchant value, revenue, expansion candidates and the sales pipeline.</p>
+<p class="res">TPV growth slowed from +103% to +44%; 72% of the latest gain came from existing merchants; 260 expansion candidates identified.</p>
+<div class="m"><i>Growth decomposition</i><i>Channel quality</i><i>Pipeline</i></div>
+<a class="lk" href="https://github.com/ali-0128/payments-analytics-portfolio/tree/main/Project5_Merchant_Growth">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="pay"><img src="assets/p6_forecast.png" alt="TPV forecast" loading="lazy" onerror="this.style.display='none'"><div class="cb">
+<span class="tag">6 &middot; Planning &middot; Python, statsmodels</span><h3>TPV Forecasting &amp; Business Planning</h3>
+<p class="q">How much volume should we plan for?</p>
+<p>Time-split validation, naive baselines, Holt-Winters, driver-based and bottom-up models, rolling backtests and scenarios.</p>
+<p class="res">Error cut from 18% to about 4% on unseen months; next 12 months EGP 635M (+25%), realistic error 7&ndash;9% over the year.</p>
+<div class="m"><i>Forecasting</i><i>Backtesting</i><i>Scenarios</i></div>
+<a class="lk" href="https://github.com/ali-0128/payments-analytics-portfolio/tree/main/Project6_TPV_Forecasting">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="oth"><img src="https://ali-0128.github.io/Portfolio/assets/churn_dashboard.png" alt="Telecom churn dashboard" loading="lazy"><div class="cb">
+<span class="tag">Excel &middot; Retention</span><h3>Telecom Customer Churn &amp; Call Center Analysis</h3>
+<p>Identified at-risk segments, contract-related churn and service issues affecting retention.</p>
+<p class="res">42.7% churn on month-to-month contracts; USD 1.67M revenue at risk quantified.</p>
+<div class="m"><i>7,043 customers</i><i>Churn</i></div>
+<a class="lk" href="https://github.com/ali-0128/telecom-customer-churn-callcenter-analysis">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="oth"><img src="https://ali-0128.github.io/Portfolio/assets/E-Comerce.png" alt="Olist dashboard" loading="lazy"><div class="cb">
+<span class="tag">Python &middot; SQL &middot; Power BI &middot; E-commerce</span><h3>Olist E-commerce Analytics</h3>
+<p>End-to-end pipeline on 100K+ marketplace orders: cleaning, SQL modelling and Power BI dashboards.</p>
+<p class="res">207% YoY growth uncovered and revenue risk from churn quantified.</p>
+<div class="m"><i>100K+ orders</i><i>Pipeline</i></div>
+<a class="lk" href="https://github.com/ali-0128/olist-ecommerce-analytics">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="oth"><img src="https://ali-0128.github.io/Portfolio/assets/stocks.png" alt="Stock risk analysis" loading="lazy"><div class="cb">
+<span class="tag">Python &middot; Quantitative finance</span><h3>Stock Performance &amp; Risk Analysis</h3>
+<p>OLS regression, Bollinger Bands and correlation analysis comparing AAPL, MSFT and TSLA with gold and the S&amp;P 500.</p>
+<p class="res">1,292 trading days profiled for beta, volatility and risk-return trade-offs.</p>
+<div class="m"><i>Risk</i><i>Regression</i></div>
+<a class="lk" href="https://github.com/ali-0128/stock-performance-risk-analysis">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="oth"><img src="https://ali-0128.github.io/Portfolio/assets/Marketing_Campaign_Dashboard.png" alt="Marketing dashboard" loading="lazy"><div class="cb">
+<span class="tag">Power BI &middot; ROI</span><h3>Marketing Campaign Performance Dashboard</h3>
+<p>Connected campaign spend with revenue, highlighted negative-ROI initiatives and ranked the most profitable channels.</p>
+<p class="res">Channel and ROI analysis that prioritises spend.</p>
+<div class="m"><i>ROI</i><i>Channels</i></div>
+<a class="lk" href="https://github.com/ali-0128/marketing-campaign-performance-dashboard">View repository &#8599;</a></div></article>
+
+<article class="card" data-g="oth"><div class="cb">
+<span class="tag">Excel &middot; E-commerce</span><h3>E-Commerce Customer 360 Analytics</h3>
+<p>An Excel-only customer 360 view built from five tables (customers, products, reviews, sessions, transactions) and presented across seven dashboard pages.</p>
+<div class="m"><i>7 dashboard pages</i><i>5 data tables</i><i>Customer analytics</i></div>
+<a class="lk" href="https://github.com/ali-0128">View GitHub &#8599;</a></div></article>
+
+</div></div></section>
+
+<section id="skills"><div class="w">
+<span class="eyebrow">Skills</span><h2>Tools and methods</h2><p class="sub"></p>
+<div class="sk">
+<div><h4>Payments &amp; Fintech Analytics</h4><p>TPV analysis, approval and decline rates, decline reasons and fraud rules, take rate (MDR) and gross margin, merchant onboarding, churn and retention, channel and method analysis, reconciliation, TPV forecasting</p></div>
+<div><h4>BI &amp; Visualization</h4><p>Power BI (Power Query, DAX, Star Schema), SAP Analytics Cloud, Tableau, Advanced Excel (Power Query, PivotTables, XLOOKUP), Looker Studio</p></div>
+<div><h4>Databases &amp; Programming</h4><p>SQL Server (CTEs, window functions, views), Python (Pandas, NumPy, Statsmodels, scikit-learn, Plotly), ETL, ERD, normalization, BigQuery</p></div>
+<div><h4>Analytics</h4><p>Data cleaning and validation, KPI development, EDA, time-series forecasting, regression, hypothesis testing, A/B testing, business storytelling</p></div>
+</div></div></section>
+
+<section id="experience"><div class="w">
+<span class="eyebrow">Experience</span><h2>Professional experience</h2><p class="sub"></p>
+<div class="job"><h3>Business Analytics Intern &mdash; Auspify Technologies</h3><small>Jul 2026 &ndash; Present &middot; Remote</small><ul><li>Delivered 6 business analytics projects covering audience segmentation, KPI development, market analysis and dashboard reporting with Power BI and Excel.</li><li>Built reports and dashboards that improved performance visibility and supported decision-making.</li></ul></div>
+<div class="job"><h3>Data Analytics Intern &mdash; National Telecommunication Institute (NTI)</h3><small>Mar 2026 &ndash; May 2026 &middot; On-site</small><ul><li>Built an end-to-end analytics pipeline on 1.45M+ records across 11 tables: cleaning, EDA, relational modelling and dashboards.</li><li>Used Python (Pandas), SQL Server and Power BI (data modelling, DAX).</li></ul></div>
+<div class="job"><h3>Freelance Data Analyst &mdash; Self-Employed</h3><small>Jul 2025 &ndash; Present</small><ul><li>Delivered client projects in sales analytics, pricing automation, KPI reporting and performance tracking.</li><li>Built Excel solutions with Power Query, PivotTables, XLOOKUP and interactive dashboards that reduced manual reporting.</li></ul></div>
+</div></section>
+
+<section id="education"><div class="w">
+<div class="two">
+<div><span class="eyebrow">Education</span><h2>Academic background</h2><ul class="cl"><li><b>Faculty of Education, Al-Azhar University, Cairo</b><br>Psychology and Statistics &middot; 2019 &ndash; 2023 &middot; Statistics and Probability, Research Methods, Behavioral Data Analysis</li><li><b>Languages</b><br>Arabic (Native) &middot; English (Professional Working Proficiency)</li></ul></div>
+<div><span class="eyebrow">Certifications</span><h2>Programs</h2><ul class="cl"><li><b>Data Analysis Track</b> &mdash; ITIDA &middot; Feb 2026</li><li><b>Data Analysis with Python</b> &mdash; freeCodeCamp &middot; Mar 2025</li><li><b>Building Business Reports Using Power BI</b> &mdash; 365 Data Science &middot; Nov 2024</li><li><b>Thinking Like an Analyst</b> &mdash; Maven Analytics &middot; Oct 2024</li></ul></div>
+</div></div></section>
+
+<section id="contact"><div class="w" style="text-align:center">
+<span class="eyebrow">Contact</span><h2>Let&rsquo;s talk payments data</h2>
+<p class="sub" style="margin:0 auto 22px">Hiring for a fintech or payments analytics role, or want to discuss the projects? I&rsquo;d be glad to connect.</p>
+<a class="btn b1" href="mailto:alirabie0128@gmail.com">Email Me</a><a class="btn b2" href="https://www.linkedin.com/in/alirabie0128/">LinkedIn</a><a class="btn b2" href="https://github.com/ali-0128">GitHub</a><a class="btn b2" href="https://ali-0128.github.io/Portfolio/">General Portfolio</a>
+</div></section>
+</main>
+<footer><div class="w">&copy; <span id="yr"></span> Ali Rabie &middot; Fintech, Payments &amp; E-commerce Analytics Portfolio</div></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
